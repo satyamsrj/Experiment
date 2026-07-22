@@ -1,1 +1,1 @@
-# just experimental purpose
+# k8s-proj

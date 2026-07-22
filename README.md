@@ -1,1 +1,1 @@
-# k8s-proj
+# k8s-mini-proj
